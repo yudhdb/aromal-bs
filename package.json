@@ -1,0 +1,13 @@
+{
+  "name": "aromal-bs",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI and library for structured daily shift-handoff checklists",
+  "main": "index.js",
+  "bin": {
+    "shift-handoff": "./index.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "license": "MIT"
+}
